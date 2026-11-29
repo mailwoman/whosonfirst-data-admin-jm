@@ -9,6 +9,19 @@
     "geom:bbox":"-77.25185,18.19594,-77.25185,18.19594",
     "geom:latitude":18.19594,
     "geom:longitude":-77.25185,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"649",
+    "gn:asciiname":"McNie",
+    "gn:country_code":"JM",
+    "gn:dem":687,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558195,
+    "gn:latitude":18.19594,
+    "gn:longitude":-77.25185,
+    "gn:modification_date":"2023-09-07",
+    "gn:name":"McNie",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558195: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558195"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031281,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"McNie",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

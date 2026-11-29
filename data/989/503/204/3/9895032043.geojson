@@ -9,6 +9,19 @@
     "geom:bbox":"-77.58711,17.9561,-77.58711,17.9561",
     "geom:latitude":17.9561,
     "geom:longitude":-77.58711,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1147",
+    "gn:asciiname":"Brambleton Hall",
+    "gn:country_code":"JM",
+    "gn:dem":248,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12680298,
+    "gn:latitude":17.9561,
+    "gn:longitude":-77.58711,
+    "gn:modification_date":"2023-12-15",
+    "gn:name":"Brambleton Hall",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12680298: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12680298"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032043,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Brambleton Hall",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

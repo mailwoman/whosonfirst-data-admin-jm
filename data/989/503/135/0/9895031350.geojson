@@ -9,6 +9,19 @@
     "geom:bbox":"-77.58464,18.03632,-77.58464,18.03632",
     "geom:latitude":18.03632,
     "geom:longitude":-77.58464,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1237",
+    "gn:asciiname":"Spice Grove",
+    "gn:country_code":"JM",
+    "gn:dem":686,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572400,
+    "gn:latitude":18.03632,
+    "gn:longitude":-77.58464,
+    "gn:modification_date":"2023-09-29",
+    "gn:name":"Spice Grove",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572400: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572400"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031350,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Spice Grove",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-76.60636,18.15186,-76.60636,18.15186",
     "geom:latitude":18.15186,
     "geom:longitude":-76.60636,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"434",
+    "gn:asciiname":"McKeane",
+    "gn:country_code":"JM",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12618056,
+    "gn:latitude":18.15186,
+    "gn:longitude":-76.60636,
+    "gn:modification_date":"2023-10-21",
+    "gn:name":"McKeane",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12618056: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12618056"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031626,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"McKeane",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

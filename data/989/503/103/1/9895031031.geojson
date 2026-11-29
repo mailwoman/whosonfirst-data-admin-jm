@@ -9,6 +9,19 @@
     "geom:bbox":"-76.44114,17.91869,-76.44114,17.91869",
     "geom:latitude":17.91869,
     "geom:longitude":-76.44114,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"328",
+    "gn:asciiname":"Lower York",
+    "gn:country_code":"JM",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547715,
+    "gn:latitude":17.91869,
+    "gn:longitude":-76.44114,
+    "gn:modification_date":"2023-08-08",
+    "gn:name":"Lower York",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547715: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547715"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031031,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Lower York",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

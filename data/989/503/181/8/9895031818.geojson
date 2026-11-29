@@ -9,6 +9,19 @@
     "geom:bbox":"-77.05538,18.37846,-77.05538,18.37846",
     "geom:latitude":18.37846,
     "geom:longitude":-77.05538,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"610",
+    "gn:asciiname":"Brother's Retreat",
+    "gn:country_code":"JM",
+    "gn:dem":198,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640188,
+    "gn:latitude":18.37846,
+    "gn:longitude":-77.05538,
+    "gn:modification_date":"2023-11-27",
+    "gn:name":"Brother's Retreat",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640188: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640188"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031818,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Brother's Retreat",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

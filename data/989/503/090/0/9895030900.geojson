@@ -9,6 +9,19 @@
     "geom:bbox":"-77.8632,18.3647,-77.8632,18.3647",
     "geom:latitude":18.3647,
     "geom:longitude":-77.8632,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"868",
+    "gn:asciiname":"Barnett Bush",
+    "gn:country_code":"JM",
+    "gn:dem":454,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541801,
+    "gn:latitude":18.3647,
+    "gn:longitude":-77.8632,
+    "gn:modification_date":"2023-07-08",
+    "gn:name":"Barnett Bush",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541801: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541801"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030900,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Barnett Bush",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

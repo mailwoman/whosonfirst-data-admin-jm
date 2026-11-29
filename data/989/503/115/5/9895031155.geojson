@@ -9,6 +9,19 @@
     "geom:bbox":"-78.08769,18.358,-78.08769,18.358",
     "geom:latitude":18.358,
     "geom:longitude":-78.08769,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"919",
+    "gn:asciiname":"Flower Hill",
+    "gn:country_code":"JM",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557358,
+    "gn:latitude":18.358,
+    "gn:longitude":-78.08769,
+    "gn:modification_date":"2023-08-23",
+    "gn:name":"Flower Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672563 (Hanover), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557358"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031155,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Flower Hill",
     "wof:parent_id":85672563,
     "wof:placetype":"locality",

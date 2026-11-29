@@ -9,6 +9,19 @@
     "geom:bbox":"-77.01008,18.22576,-77.01008,18.22576",
     "geom:latitude":18.22576,
     "geom:longitude":-77.01008,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1404",
+    "gn:asciiname":"Spring Farm",
+    "gn:country_code":"JM",
+    "gn:dem":543,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574151,
+    "gn:latitude":18.22576,
+    "gn:longitude":-77.01008,
+    "gn:modification_date":"2023-10-13",
+    "gn:name":"Spring Farm",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574151: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574151"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031519,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Spring Farm",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

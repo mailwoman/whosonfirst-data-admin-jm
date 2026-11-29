@@ -9,6 +9,19 @@
     "geom:bbox":"-77.76535,18.42247,-77.76535,18.42247",
     "geom:latitude":18.42247,
     "geom:longitude":-77.76535,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"825",
+    "gn:asciiname":"New Canaan",
+    "gn:country_code":"JM",
+    "gn:dem":143,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541427,
+    "gn:latitude":18.42247,
+    "gn:longitude":-77.76535,
+    "gn:modification_date":"2023-06-22",
+    "gn:name":"New Canaan",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541427: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541427"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030874,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"New Canaan",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

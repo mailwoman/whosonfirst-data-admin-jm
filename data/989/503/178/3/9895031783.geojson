@@ -9,6 +9,19 @@
     "geom:bbox":"-77.3111,18.397,-77.3111,18.397",
     "geom:latitude":18.397,
     "geom:longitude":-77.3111,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"620",
+    "gn:asciiname":"Thatchfield",
+    "gn:country_code":"JM",
+    "gn:dem":527,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640034,
+    "gn:latitude":18.397,
+    "gn:longitude":-77.3111,
+    "gn:modification_date":"2023-11-24",
+    "gn:name":"Thatchfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640034"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031783,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Thatchfield",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

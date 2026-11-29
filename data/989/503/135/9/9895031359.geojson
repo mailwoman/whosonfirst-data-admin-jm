@@ -9,6 +9,19 @@
     "geom:bbox":"-77.6667,17.94048,-77.6667,17.94048",
     "geom:latitude":17.94048,
     "geom:longitude":-77.6667,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1152",
+    "gn:asciiname":"Corsham",
+    "gn:country_code":"JM",
+    "gn:dem":631,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572420,
+    "gn:latitude":17.94048,
+    "gn:longitude":-77.6667,
+    "gn:modification_date":"2023-09-16",
+    "gn:name":"Corsham",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572420: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572420"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031359,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Corsham",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

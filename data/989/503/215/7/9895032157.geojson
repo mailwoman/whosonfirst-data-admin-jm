@@ -9,6 +9,19 @@
     "geom:bbox":"-77.291,18.05226,-77.291,18.05226",
     "geom:latitude":18.05226,
     "geom:longitude":-77.291,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1331",
+    "gn:asciiname":"Ashley Candia",
+    "gn:country_code":"JM",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688946,
+    "gn:latitude":18.05226,
+    "gn:longitude":-77.291,
+    "gn:modification_date":"2023-12-30",
+    "gn:name":"Ashley Candia",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688946: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688946"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032157,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Ashley Candia",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

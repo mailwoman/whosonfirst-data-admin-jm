@@ -9,6 +9,19 @@
     "geom:bbox":"-77.62587,18.12347,-77.62587,18.12347",
     "geom:latitude":18.12347,
     "geom:longitude":-77.62587,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1129",
+    "gn:asciiname":"Spring Head",
+    "gn:country_code":"JM",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12680169,
+    "gn:latitude":18.12347,
+    "gn:longitude":-77.62587,
+    "gn:modification_date":"2023-12-13",
+    "gn:name":"Spring Head",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12680169: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12680169"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032036,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Spring Head",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.89507,18.29031,-77.89507,18.29031",
     "geom:latitude":18.29031,
     "geom:longitude":-77.89507,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"871",
+    "gn:asciiname":"Retrieve - part of",
+    "gn:country_code":"JM",
+    "gn:dem":209,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719829,
+    "gn:latitude":18.29031,
+    "gn:longitude":-77.89507,
+    "gn:modification_date":"2024-02-01",
+    "gn:name":"Retrieve - part of",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719829: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719829"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032173,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Retrieve - part of",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

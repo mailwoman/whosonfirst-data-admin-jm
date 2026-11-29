@@ -9,6 +9,19 @@
     "geom:bbox":"-77.172,17.9819,-77.172,17.9819",
     "geom:latitude":17.9819,
     "geom:longitude":-77.172,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1366",
+    "gn:asciiname":"Shands Pen",
+    "gn:country_code":"JM",
+    "gn:dem":199,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12688893,
+    "gn:latitude":17.9819,
+    "gn:longitude":-77.172,
+    "gn:modification_date":"2023-12-29",
+    "gn:name":"Shands Pen",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688893"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032138,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Shands Pen",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

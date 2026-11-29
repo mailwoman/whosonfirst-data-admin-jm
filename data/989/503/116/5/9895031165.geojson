@@ -9,6 +9,19 @@
     "geom:bbox":"-78.229,18.3125,-78.229,18.3125",
     "geom:latitude":18.3125,
     "geom:longitude":-78.229,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1038",
+    "gn:asciiname":"Midgham Mountain",
+    "gn:country_code":"JM",
+    "gn:dem":113,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557406,
+    "gn:latitude":18.3125,
+    "gn:longitude":-78.229,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"Midgham Mountain",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557406: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557406"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031165,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Midgham Mountain",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

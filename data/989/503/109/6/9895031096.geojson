@@ -9,6 +9,19 @@
     "geom:bbox":"-76.46188,17.9464,-76.46188,17.9464",
     "geom:latitude":17.9464,
     "geom:longitude":-76.46188,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"330",
+    "gn:asciiname":"Stewart Field",
+    "gn:country_code":"JM",
+    "gn:dem":211,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557034,
+    "gn:latitude":17.9464,
+    "gn:longitude":-76.46188,
+    "gn:modification_date":"2023-08-16",
+    "gn:name":"Stewart Field",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557034: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557034"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031096,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Stewart Field",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

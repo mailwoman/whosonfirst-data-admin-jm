@@ -9,6 +9,19 @@
     "geom:bbox":"-77.87778,18.27085,-77.87778,18.27085",
     "geom:latitude":18.27085,
     "geom:longitude":-77.87778,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"873",
+    "gn:asciiname":"Stevenage",
+    "gn:country_code":"JM",
+    "gn:dem":362,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12648296,
+    "gn:latitude":18.27085,
+    "gn:longitude":-77.87778,
+    "gn:modification_date":"2023-12-08",
+    "gn:name":"Stevenage",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12648296: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12648296"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031961,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Stevenage",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

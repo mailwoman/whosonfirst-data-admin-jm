@@ -9,6 +9,19 @@
     "geom:bbox":"-77.24224,17.98795,-77.24224,17.98795",
     "geom:latitude":17.98795,
     "geom:longitude":-77.24224,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1345",
+    "gn:asciiname":"Rectory Lands",
+    "gn:country_code":"JM",
+    "gn:dem":86,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12546965,
+    "gn:latitude":17.98795,
+    "gn:longitude":-77.24224,
+    "gn:modification_date":"2024-01-05",
+    "gn:name":"Rectory Lands",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12546965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12546965"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030944,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Rectory Lands",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

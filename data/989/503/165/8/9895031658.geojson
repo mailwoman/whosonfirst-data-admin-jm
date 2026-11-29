@@ -9,6 +9,19 @@
     "geom:bbox":"-76.78695,18.06715,-76.78695,18.06715",
     "geom:latitude":18.06715,
     "geom:longitude":-76.78695,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15024",
+    "gn:asciiname":"Bridgemount",
+    "gn:country_code":"JM",
+    "gn:dem":369,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625357,
+    "gn:latitude":18.06715,
+    "gn:longitude":-76.78695,
+    "gn:modification_date":"2023-10-28",
+    "gn:name":"Bridgemount",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625357: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625357"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031658,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Bridgemount",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

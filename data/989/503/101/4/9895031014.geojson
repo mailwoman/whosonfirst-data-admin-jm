@@ -9,6 +9,19 @@
     "geom:bbox":"-76.72265,18.18943,-76.72265,18.18943",
     "geom:latitude":18.18943,
     "geom:longitude":-76.72265,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"442",
+    "gn:asciiname":"Harmony Hill",
+    "gn:country_code":"JM",
+    "gn:dem":735,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547367,
+    "gn:latitude":18.18943,
+    "gn:longitude":-76.72265,
+    "gn:modification_date":"2023-10-20",
+    "gn:name":"Harmony Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547367: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547367"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031014,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Harmony Hill",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

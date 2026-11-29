@@ -9,6 +9,19 @@
     "geom:bbox":"-77.9007,18.2903,-77.9007,18.2903",
     "geom:latitude":18.2903,
     "geom:longitude":-77.9007,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"872",
+    "gn:asciiname":"Bruce Hall",
+    "gn:country_code":"JM",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541739,
+    "gn:latitude":18.2903,
+    "gn:longitude":-77.9007,
+    "gn:modification_date":"2023-07-07",
+    "gn:name":"Bruce Hall",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541739: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541739"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030893,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Bruce Hall",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

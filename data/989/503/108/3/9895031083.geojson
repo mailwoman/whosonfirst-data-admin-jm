@@ -9,6 +9,19 @@
     "geom:bbox":"-76.6107,18.0367,-76.6107,18.0367",
     "geom:latitude":18.0367,
     "geom:longitude":-76.6107,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"303",
+    "gn:asciiname":"Radnor",
+    "gn:country_code":"JM",
+    "gn:dem":1156,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12548194,
+    "gn:latitude":18.0367,
+    "gn:longitude":-76.6107,
+    "gn:modification_date":"2023-08-15",
+    "gn:name":"Radnor",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12548194: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12548194"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031083,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Radnor",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

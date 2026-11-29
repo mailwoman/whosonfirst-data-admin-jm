@@ -9,6 +9,19 @@
     "geom:bbox":"-77.76583,18.18962,-77.76583,18.18962",
     "geom:latitude":18.18962,
     "geom:longitude":-77.76583,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1114",
+    "gn:asciiname":"Trenail",
+    "gn:country_code":"JM",
+    "gn:dem":239,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558128,
+    "gn:latitude":18.18962,
+    "gn:longitude":-77.76583,
+    "gn:modification_date":"2023-09-06",
+    "gn:name":"Trenail",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558128: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558128"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031269,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Trenail",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

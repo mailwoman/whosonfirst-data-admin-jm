@@ -9,6 +9,19 @@
     "geom:bbox":"-77.82901,18.39668,-77.82901,18.39668",
     "geom:latitude":18.39668,
     "geom:longitude":-77.82901,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"828",
+    "gn:asciiname":"Sunderland Estate",
+    "gn:country_code":"JM",
+    "gn:dem":193,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640772,
+    "gn:latitude":18.39668,
+    "gn:longitude":-77.82901,
+    "gn:modification_date":"2023-12-07",
+    "gn:name":"Sunderland Estate",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640772: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640772"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031936,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Sunderland Estate",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

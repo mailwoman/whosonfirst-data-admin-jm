@@ -9,6 +9,19 @@
     "geom:bbox":"-76.6105,18.17,-76.6105,18.17",
     "geom:latitude":18.17,
     "geom:longitude":-76.6105,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"437",
+    "gn:asciiname":"Mount Hermon",
+    "gn:country_code":"JM",
+    "gn:dem":185,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607354,
+    "gn:latitude":18.17,
+    "gn:longitude":-76.6105,
+    "gn:modification_date":"2023-10-20",
+    "gn:name":"Mount Hermon",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607354: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607354"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031608,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mount Hermon",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

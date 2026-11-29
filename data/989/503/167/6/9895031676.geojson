@@ -9,6 +9,19 @@
     "geom:bbox":"-76.71117,18.04401,-76.71117,18.04401",
     "geom:latitude":18.04401,
     "geom:longitude":-76.71117,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15125",
+    "gn:asciiname":"Penfield",
+    "gn:country_code":"JM",
+    "gn:dem":671,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625627,
+    "gn:latitude":18.04401,
+    "gn:longitude":-76.71117,
+    "gn:modification_date":"2023-10-31",
+    "gn:name":"Penfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625627: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625627"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031676,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Penfield",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

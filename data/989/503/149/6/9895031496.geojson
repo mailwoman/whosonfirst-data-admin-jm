@@ -9,6 +9,19 @@
     "geom:bbox":"-77.123,18.10431,-77.123,18.10431",
     "geom:latitude":18.10431,
     "geom:longitude":-77.123,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1424",
+    "gn:asciiname":"Pigeon Hill",
+    "gn:country_code":"JM",
+    "gn:dem":563,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574095,
+    "gn:latitude":18.10431,
+    "gn:longitude":-77.123,
+    "gn:modification_date":"2023-11-15",
+    "gn:name":"Pigeon Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574095: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574095"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031496,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Pigeon Hill",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

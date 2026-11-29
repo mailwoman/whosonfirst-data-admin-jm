@@ -9,6 +9,19 @@
     "geom:bbox":"-77.89448,18.29318,-77.89448,18.29318",
     "geom:latitude":18.29318,
     "geom:longitude":-77.89448,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"871",
+    "gn:asciiname":"Richmond Hill",
+    "gn:country_code":"JM",
+    "gn:dem":216,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541738,
+    "gn:latitude":18.29318,
+    "gn:longitude":-77.89448,
+    "gn:modification_date":"2023-07-06",
+    "gn:name":"Richmond Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541738: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541738"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030892,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Richmond Hill",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

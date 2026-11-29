@@ -9,6 +9,19 @@
     "geom:bbox":"-77.48041,18.43639,-77.48041,18.43639",
     "geom:latitude":18.43639,
     "geom:longitude":-77.48041,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"720",
+    "gn:asciiname":"Lysworney",
+    "gn:country_code":"JM",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640407,
+    "gn:latitude":18.43639,
+    "gn:longitude":-77.48041,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Lysworney",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640407: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640407"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031844,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Lysworney",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

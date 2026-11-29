@@ -9,6 +9,19 @@
     "geom:bbox":"-77.6161,18.03397,-77.6161,18.03397",
     "geom:latitude":18.03397,
     "geom:longitude":-77.6161,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1132",
+    "gn:asciiname":"Phantilands",
+    "gn:country_code":"JM",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572398,
+    "gn:latitude":18.03397,
+    "gn:longitude":-77.6161,
+    "gn:modification_date":"2023-09-16",
+    "gn:name":"Phantilands",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572398: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572398"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031349,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Phantilands",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

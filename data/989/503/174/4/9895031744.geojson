@@ -9,6 +9,19 @@
     "geom:bbox":"-77.02521,18.01698,-77.02521,18.01698",
     "geom:latitude":18.01698,
     "geom:longitude":-77.02521,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1422",
+    "gn:asciiname":"Naseberry Village",
+    "gn:country_code":"JM",
+    "gn:dem":121,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLS",
+    "gn:geonameid":12639814,
+    "gn:latitude":18.01698,
+    "gn:longitude":-77.02521,
+    "gn:modification_date":"2023-11-17",
+    "gn:name":"Naseberry Village",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639814: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639814"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031744,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Naseberry Village",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

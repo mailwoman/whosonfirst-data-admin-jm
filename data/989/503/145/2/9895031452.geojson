@@ -9,6 +9,19 @@
     "geom:bbox":"-77.51797,18.06628,-77.51797,18.06628",
     "geom:latitude":18.06628,
     "geom:longitude":-77.51797,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1235",
+    "gn:asciiname":"New Green",
+    "gn:country_code":"JM",
+    "gn:dem":654,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573761,
+    "gn:latitude":18.06628,
+    "gn:longitude":-77.51797,
+    "gn:modification_date":"2023-10-01",
+    "gn:name":"New Green",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573761: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573761"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031452,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"New Green",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

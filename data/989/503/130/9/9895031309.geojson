@@ -9,6 +9,19 @@
     "geom:bbox":"-77.45153,18.39394,-77.45153,18.39394",
     "geom:latitude":18.39394,
     "geom:longitude":-77.45153,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"721",
+    "gn:asciiname":"Wilson Vale",
+    "gn:country_code":"JM",
+    "gn:dem":242,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572127,
+    "gn:latitude":18.39394,
+    "gn:longitude":-77.45153,
+    "gn:modification_date":"2023-09-11",
+    "gn:name":"Wilson Vale",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572127: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572127"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031309,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Wilson Vale",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

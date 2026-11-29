@@ -9,6 +9,19 @@
     "geom:bbox":"-77.872,18.396,-77.872,18.396",
     "geom:latitude":18.396,
     "geom:longitude":-77.872,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"859",
+    "gn:asciiname":"Mount Vernon",
+    "gn:country_code":"JM",
+    "gn:dem":469,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541324,
+    "gn:latitude":18.396,
+    "gn:longitude":-77.872,
+    "gn:modification_date":"2023-12-07",
+    "gn:name":"Mount Vernon",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541324: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541324"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030871,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mount Vernon",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

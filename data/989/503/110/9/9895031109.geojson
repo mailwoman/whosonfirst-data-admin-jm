@@ -9,6 +9,19 @@
     "geom:bbox":"-77.63274,18.25604,-77.63274,18.25604",
     "geom:latitude":18.25604,
     "geom:longitude":-77.63274,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"728",
+    "gn:asciiname":"Wilson's Run",
+    "gn:country_code":"JM",
+    "gn:dem":556,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557097,
+    "gn:latitude":18.25604,
+    "gn:longitude":-77.63274,
+    "gn:modification_date":"2023-08-19",
+    "gn:name":"Wilson's Run",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557097: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557097"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031109,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Wilson's Run",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

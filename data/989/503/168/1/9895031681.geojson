@@ -9,6 +9,19 @@
     "geom:bbox":"-76.67862,17.95439,-76.67862,17.95439",
     "geom:latitude":17.95439,
     "geom:longitude":-76.67862,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15085",
+    "gn:asciiname":"Greenvale",
+    "gn:country_code":"JM",
+    "gn:dem":218,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625798,
+    "gn:latitude":17.95439,
+    "gn:longitude":-76.67862,
+    "gn:modification_date":"2023-11-03",
+    "gn:name":"Greenvale",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625798: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625798"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031681,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Greenvale",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

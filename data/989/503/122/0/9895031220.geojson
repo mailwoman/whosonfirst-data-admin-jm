@@ -9,6 +9,19 @@
     "geom:bbox":"-77.94737,18.29,-77.94737,18.29",
     "geom:latitude":18.29,
     "geom:longitude":-77.94737,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1019",
+    "gn:asciiname":"Wedderburn",
+    "gn:country_code":"JM",
+    "gn:dem":322,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557624,
+    "gn:latitude":18.29,
+    "gn:longitude":-77.94737,
+    "gn:modification_date":"2023-08-29",
+    "gn:name":"Wedderburn",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557624: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557624"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031220,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Wedderburn",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

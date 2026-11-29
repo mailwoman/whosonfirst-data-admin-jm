@@ -9,6 +9,19 @@
     "geom:bbox":"-77.56629,18.24113,-77.56629,18.24113",
     "geom:latitude":18.24113,
     "geom:longitude":-77.56629,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1202",
+    "gn:asciiname":"Carter",
+    "gn:country_code":"JM",
+    "gn:dem":752,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572699,
+    "gn:latitude":18.24113,
+    "gn:longitude":-77.56629,
+    "gn:modification_date":"2023-09-25",
+    "gn:name":"Carter",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572699: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572699"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031423,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Carter",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

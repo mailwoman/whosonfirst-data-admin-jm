@@ -9,6 +9,19 @@
     "geom:bbox":"-76.33002,17.89876,-76.33002,17.89876",
     "geom:latitude":17.89876,
     "geom:longitude":-76.33002,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"354",
+    "gn:asciiname":"Stokesfield",
+    "gn:country_code":"JM",
+    "gn:dem":12,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557044,
+    "gn:latitude":17.89876,
+    "gn:longitude":-76.33002,
+    "gn:modification_date":"2023-08-17",
+    "gn:name":"Stokesfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557044: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557044"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031102,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Stokesfield",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

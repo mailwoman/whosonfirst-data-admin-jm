@@ -9,6 +9,19 @@
     "geom:bbox":"-77.827,18.3174,-77.827,18.3174",
     "geom:latitude":18.3174,
     "geom:longitude":-77.827,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"866",
+    "gn:asciiname":"Flamstead Gardens",
+    "gn:country_code":"JM",
+    "gn:dem":547,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640700,
+    "gn:latitude":18.3174,
+    "gn:longitude":-77.827,
+    "gn:modification_date":"2023-12-05",
+    "gn:name":"Flamstead Gardens",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640700: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640700"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031931,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Flamstead Gardens",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

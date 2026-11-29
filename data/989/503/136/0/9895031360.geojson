@@ -9,6 +9,19 @@
     "geom:bbox":"-77.66093,17.94176,-77.66093,17.94176",
     "geom:latitude":17.94176,
     "geom:longitude":-77.66093,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1152",
+    "gn:asciiname":"Dalton",
+    "gn:country_code":"JM",
+    "gn:dem":528,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572421,
+    "gn:latitude":17.94176,
+    "gn:longitude":-77.66093,
+    "gn:modification_date":"2023-09-16",
+    "gn:name":"Dalton",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572421: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572421"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031360,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Dalton",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

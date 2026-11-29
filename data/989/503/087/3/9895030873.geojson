@@ -9,6 +9,19 @@
     "geom:bbox":"-77.8799,18.2922,-77.8799,18.2922",
     "geom:latitude":18.2922,
     "geom:longitude":-77.8799,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"873",
+    "gn:asciiname":"Quarry",
+    "gn:country_code":"JM",
+    "gn:dem":492,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541418,
+    "gn:latitude":18.2922,
+    "gn:longitude":-77.8799,
+    "gn:modification_date":"2023-06-22",
+    "gn:name":"Quarry",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541418: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541418"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030873,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Quarry",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

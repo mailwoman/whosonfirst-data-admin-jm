@@ -9,6 +9,19 @@
     "geom:bbox":"-76.63047,18.194,-76.63047,18.194",
     "geom:latitude":18.194,
     "geom:longitude":-76.63047,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Graham Hall",
+    "gn:country_code":"JM",
+    "gn:dem":292,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607358,
+    "gn:latitude":18.194,
+    "gn:longitude":-76.63047,
+    "gn:modification_date":"2023-10-20",
+    "gn:name":"Graham Hall",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607358: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607358"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031611,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Graham Hall",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.8977,18.353,-77.8977,18.353",
     "geom:latitude":18.353,
     "geom:longitude":-77.8977,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"868",
+    "gn:asciiname":"Nairn",
+    "gn:country_code":"JM",
+    "gn:dem":343,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541803,
+    "gn:latitude":18.353,
+    "gn:longitude":-77.8977,
+    "gn:modification_date":"2023-07-08",
+    "gn:name":"Nairn",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541803: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541803"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030902,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Nairn",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

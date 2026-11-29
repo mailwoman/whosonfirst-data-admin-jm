@@ -9,6 +9,19 @@
     "geom:bbox":"-77.38675,18.3519,-77.38675,18.3519",
     "geom:latitude":18.3519,
     "geom:longitude":-77.38675,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"625",
+    "gn:asciiname":"Georges Grove",
+    "gn:country_code":"JM",
+    "gn:dem":533,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640429,
+    "gn:latitude":18.3519,
+    "gn:longitude":-77.38675,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Georges Grove",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640429: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640429"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031846,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Georges Grove",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

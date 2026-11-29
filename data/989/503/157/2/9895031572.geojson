@@ -9,6 +9,19 @@
     "geom:bbox":"-76.6938,18.09682,-76.6938,18.09682",
     "geom:latitude":18.09682,
     "geom:longitude":-76.6938,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"444",
+    "gn:asciiname":"Wallenford",
+    "gn:country_code":"JM",
+    "gn:dem":1059,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607282,
+    "gn:latitude":18.09682,
+    "gn:longitude":-76.6938,
+    "gn:modification_date":"2023-10-18",
+    "gn:name":"Wallenford",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607282: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607282"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031572,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Wallenford",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-76.59567,18.13273,-76.59567,18.13273",
     "geom:latitude":18.13273,
     "geom:longitude":-76.59567,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"434",
+    "gn:asciiname":"Grasspiece",
+    "gn:country_code":"JM",
+    "gn:dem":377,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607305,
+    "gn:latitude":18.13273,
+    "gn:longitude":-76.59567,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"Grasspiece",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607305: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607305"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031591,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Grasspiece",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

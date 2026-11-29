@@ -9,6 +9,19 @@
     "geom:bbox":"-77.2362,18.372,-77.2362,18.372",
     "geom:latitude":18.372,
     "geom:longitude":-77.2362,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"629",
+    "gn:asciiname":"Content - part",
+    "gn:country_code":"JM",
+    "gn:dem":588,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640336,
+    "gn:latitude":18.372,
+    "gn:longitude":-77.2362,
+    "gn:modification_date":"2023-11-28",
+    "gn:name":"Content - part",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640336: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640336"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031841,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Content - part",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

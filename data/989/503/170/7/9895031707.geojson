@@ -9,6 +9,19 @@
     "geom:bbox":"-76.84977,18.16664,-76.84977,18.16664",
     "geom:latitude":18.16664,
     "geom:longitude":-76.84977,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15110",
+    "gn:asciiname":"King Weston",
+    "gn:country_code":"JM",
+    "gn:dem":295,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12639633,
+    "gn:latitude":18.16664,
+    "gn:longitude":-76.84977,
+    "gn:modification_date":"2023-11-13",
+    "gn:name":"King Weston",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639633: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639633"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031707,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"King Weston",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

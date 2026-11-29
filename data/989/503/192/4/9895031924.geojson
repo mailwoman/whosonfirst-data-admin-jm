@@ -9,6 +9,19 @@
     "geom:bbox":"-77.90078,18.2775,-77.90078,18.2775",
     "geom:latitude":18.2775,
     "geom:longitude":-77.90078,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Grey Land",
+    "gn:country_code":"JM",
+    "gn:dem":195,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640672,
+    "gn:latitude":18.2775,
+    "gn:longitude":-77.90078,
+    "gn:modification_date":"2023-12-05",
+    "gn:name":"Grey Land",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640672: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640672"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031924,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Grey Land",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

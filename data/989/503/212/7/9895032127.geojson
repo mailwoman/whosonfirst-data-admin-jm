@@ -9,6 +9,19 @@
     "geom:bbox":"-77.18769,17.99293,-77.18769,17.99293",
     "geom:latitude":17.99293,
     "geom:longitude":-77.18769,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1348",
+    "gn:asciiname":"Breadland Pen",
+    "gn:country_code":"JM",
+    "gn:dem":155,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688859,
+    "gn:latitude":17.99293,
+    "gn:longitude":-77.18769,
+    "gn:modification_date":"2023-12-28",
+    "gn:name":"Breadland Pen",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688859: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688859"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032127,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Breadland Pen",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

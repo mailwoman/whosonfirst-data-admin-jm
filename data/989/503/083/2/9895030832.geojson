@@ -9,6 +9,19 @@
     "geom:bbox":"-76.92738,18.13828,-76.92738,18.13828",
     "geom:latitude":18.13828,
     "geom:longitude":-76.92738,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Omeally",
+    "gn:country_code":"JM",
+    "gn:dem":268,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12534937,
+    "gn:latitude":18.13828,
+    "gn:longitude":-76.92738,
+    "gn:modification_date":"2023-07-10",
+    "gn:name":"Omeally",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12534937: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12534937"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030832,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Omeally",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

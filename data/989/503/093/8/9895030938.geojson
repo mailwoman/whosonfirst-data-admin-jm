@@ -9,6 +9,19 @@
     "geom:bbox":"-77.26348,18.12048,-77.26348,18.12048",
     "geom:latitude":18.12048,
     "geom:longitude":-77.26348,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1313",
+    "gn:asciiname":"Ashley Kraal",
+    "gn:country_code":"JM",
+    "gn:dem":296,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12546953,
+    "gn:latitude":18.12048,
+    "gn:longitude":-77.26348,
+    "gn:modification_date":"2023-07-14",
+    "gn:name":"Ashley Kraal",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12546953: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12546953"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030938,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Ashley Kraal",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

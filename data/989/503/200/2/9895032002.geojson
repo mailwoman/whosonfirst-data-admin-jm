@@ -9,6 +9,19 @@
     "geom:bbox":"-77.8943,18.2165,-77.8943,18.2165",
     "geom:latitude":18.2165,
     "geom:longitude":-77.8943,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1073",
+    "gn:asciiname":"Bershire",
+    "gn:country_code":"JM",
+    "gn:dem":361,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12648393,
+    "gn:latitude":18.2165,
+    "gn:longitude":-77.8943,
+    "gn:modification_date":"2023-12-10",
+    "gn:name":"Bershire",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12648393: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12648393"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032002,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Bershire",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

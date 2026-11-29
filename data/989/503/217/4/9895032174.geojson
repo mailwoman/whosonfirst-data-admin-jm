@@ -9,6 +9,19 @@
     "geom:bbox":"-77.31477,17.85427,-77.31477,17.85427",
     "geom:latitude":17.85427,
     "geom:longitude":-77.31477,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1375",
+    "gn:asciiname":"Sedge Pond",
+    "gn:country_code":"JM",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12719887,
+    "gn:latitude":17.85427,
+    "gn:longitude":-77.31477,
+    "gn:modification_date":"2024-02-02",
+    "gn:name":"Sedge Pond",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12719887: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12719887"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032174,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Sedge Pond",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

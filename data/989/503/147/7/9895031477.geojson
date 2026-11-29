@@ -9,6 +9,19 @@
     "geom:bbox":"-76.95076,18.0873,-76.95076,18.0873",
     "geom:latitude":18.0873,
     "geom:longitude":-76.95076,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1414",
+    "gn:asciiname":"Hampstead",
+    "gn:country_code":"JM",
+    "gn:dem":594,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574010,
+    "gn:latitude":18.0873,
+    "gn:longitude":-76.95076,
+    "gn:modification_date":"2023-10-10",
+    "gn:name":"Hampstead",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574010: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574010"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031477,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Hampstead",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

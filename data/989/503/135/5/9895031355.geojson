@@ -9,6 +9,19 @@
     "geom:bbox":"-77.62936,17.92793,-77.62936,17.92793",
     "geom:latitude":17.92793,
     "geom:longitude":-77.62936,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1150",
+    "gn:asciiname":"Red Bank",
+    "gn:country_code":"JM",
+    "gn:dem":338,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572412,
+    "gn:latitude":17.92793,
+    "gn:longitude":-77.62936,
+    "gn:modification_date":"2023-09-16",
+    "gn:name":"Red Bank",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572412: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572412"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031355,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Red Bank",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

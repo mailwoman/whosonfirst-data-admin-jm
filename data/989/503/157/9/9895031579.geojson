@@ -9,6 +9,19 @@
     "geom:bbox":"-76.74899,18.065,-76.74899,18.065",
     "geom:latitude":18.065,
     "geom:longitude":-76.74899,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15119",
+    "gn:asciiname":"Peters Rock",
+    "gn:country_code":"JM",
+    "gn:dem":608,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607290,
+    "gn:latitude":18.065,
+    "gn:longitude":-76.74899,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"Peters Rock",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607290: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607290"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031579,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Peters Rock",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

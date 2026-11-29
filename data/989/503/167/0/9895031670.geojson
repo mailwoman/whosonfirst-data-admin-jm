@@ -9,6 +9,19 @@
     "geom:bbox":"-76.84073,18.08137,-76.84073,18.08137",
     "geom:latitude":18.08137,
     "geom:longitude":-76.84073,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15117",
+    "gn:asciiname":"Good Hope",
+    "gn:country_code":"JM",
+    "gn:dem":499,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625545,
+    "gn:latitude":18.08137,
+    "gn:longitude":-76.84073,
+    "gn:modification_date":"2023-10-30",
+    "gn:name":"Good Hope",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625545: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625545"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031670,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Good Hope",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

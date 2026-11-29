@@ -9,6 +9,19 @@
     "geom:bbox":"-77.75027,17.94734,-77.75027,17.94734",
     "geom:latitude":17.94734,
     "geom:longitude":-77.75027,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1141",
+    "gn:asciiname":"Ridge Pen",
+    "gn:country_code":"JM",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12648434,
+    "gn:latitude":17.94734,
+    "gn:longitude":-77.75027,
+    "gn:modification_date":"2023-12-11",
+    "gn:name":"Ridge Pen",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12648434: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12648434"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032008,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Ridge Pen",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.7157,17.89406,-77.7157,17.89406",
     "geom:latitude":17.89406,
     "geom:longitude":-77.7157,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1157",
+    "gn:asciiname":"Campbells Run",
+    "gn:country_code":"JM",
+    "gn:dem":249,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572374,
+    "gn:latitude":17.89406,
+    "gn:longitude":-77.7157,
+    "gn:modification_date":"2023-09-15",
+    "gn:name":"Campbells Run",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572374: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572374"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031343,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Campbells Run",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

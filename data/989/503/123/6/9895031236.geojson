@@ -9,6 +9,19 @@
     "geom:bbox":"-77.61705,18.39265,-77.61705,18.39265",
     "geom:latitude":18.39265,
     "geom:longitude":-77.61705,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"715",
+    "gn:asciiname":"Piedmont",
+    "gn:country_code":"JM",
+    "gn:dem":229,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557795,
+    "gn:latitude":18.39265,
+    "gn:longitude":-77.61705,
+    "gn:modification_date":"2023-09-01",
+    "gn:name":"Piedmont",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557795: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557795"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031236,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Piedmont",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

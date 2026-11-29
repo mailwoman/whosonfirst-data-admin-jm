@@ -9,6 +9,19 @@
     "geom:bbox":"-76.6007,18.1635,-76.6007,18.1635",
     "geom:latitude":18.1635,
     "geom:longitude":-76.6007,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"436",
+    "gn:asciiname":"Guatamala",
+    "gn:country_code":"JM",
+    "gn:dem":126,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547342,
+    "gn:latitude":18.1635,
+    "gn:longitude":-76.6007,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"Guatamala",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547342: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547342"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031008,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Guatamala",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

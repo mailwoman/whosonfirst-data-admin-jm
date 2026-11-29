@@ -9,6 +9,19 @@
     "geom:bbox":"-76.93559,18.22637,-76.93559,18.22637",
     "geom:latitude":18.22637,
     "geom:longitude":-76.93559,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1405",
+    "gn:asciiname":"Coldingham",
+    "gn:country_code":"JM",
+    "gn:dem":299,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574181,
+    "gn:latitude":18.22637,
+    "gn:longitude":-76.93559,
+    "gn:modification_date":"2023-10-14",
+    "gn:name":"Coldingham",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574181: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574181"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031542,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Coldingham",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.44337,17.92117,-77.44337,17.92117",
     "geom:latitude":17.92117,
     "geom:longitude":-77.44337,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1273",
+    "gn:asciiname":"Frankfield",
+    "gn:country_code":"JM",
+    "gn:dem":509,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572693,
+    "gn:latitude":17.92117,
+    "gn:longitude":-77.44337,
+    "gn:modification_date":"2023-12-17",
+    "gn:name":"Frankfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572693: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572693"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031421,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Frankfield",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-78.01036,18.14309,-78.01036,18.14309",
     "geom:latitude":18.14309,
     "geom:longitude":-78.01036,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1079",
+    "gn:asciiname":"Mount Airy",
+    "gn:country_code":"JM",
+    "gn:dem":134,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640542,
+    "gn:latitude":18.14309,
+    "gn:longitude":-78.01036,
+    "gn:modification_date":"2023-12-01",
+    "gn:name":"Mount Airy",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640542: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640542"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031875,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mount Airy",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

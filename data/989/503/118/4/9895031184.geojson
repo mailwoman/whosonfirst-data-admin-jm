@@ -9,6 +9,19 @@
     "geom:bbox":"-78.1781,18.30829,-78.1781,18.30829",
     "geom:latitude":18.30829,
     "geom:longitude":-78.1781,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1002",
+    "gn:asciiname":"Sterling",
+    "gn:country_code":"JM",
+    "gn:dem":26,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557464,
+    "gn:latitude":18.30829,
+    "gn:longitude":-78.1781,
+    "gn:modification_date":"2023-08-25",
+    "gn:name":"Sterling",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557464: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557464"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031184,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Sterling",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

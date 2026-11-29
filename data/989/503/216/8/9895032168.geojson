@@ -9,6 +9,19 @@
     "geom:bbox":"-77.83487,18.11584,-77.83487,18.11584",
     "geom:latitude":18.11584,
     "geom:longitude":-77.83487,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1117",
+    "gn:asciiname":"Gainsborough",
+    "gn:country_code":"JM",
+    "gn:dem":94,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12689522,
+    "gn:latitude":18.11584,
+    "gn:longitude":-77.83487,
+    "gn:modification_date":"2024-01-09",
+    "gn:name":"Gainsborough",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12689522: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12689522"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032168,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Gainsborough",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

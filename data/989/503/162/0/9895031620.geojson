@@ -9,6 +9,19 @@
     "geom:bbox":"-76.5541,18.19925,-76.5541,18.19925",
     "geom:latitude":18.19925,
     "geom:longitude":-76.5541,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"Hermitage Farm",
+    "gn:country_code":"JM",
+    "gn:dem":27,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12612718,
+    "gn:latitude":18.19925,
+    "gn:longitude":-76.5541,
+    "gn:modification_date":"2023-10-20",
+    "gn:name":"Hermitage Farm",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12612718: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12612718"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031620,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Hermitage Farm",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.50879,18.2126,-77.50879,18.2126",
     "geom:latitude":18.2126,
     "geom:longitude":-77.50879,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1204",
+    "gn:asciiname":"Dobson",
+    "gn:country_code":"JM",
+    "gn:dem":858,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572609,
+    "gn:latitude":18.2126,
+    "gn:longitude":-77.50879,
+    "gn:modification_date":"2023-09-25",
+    "gn:name":"Dobson",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572609: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572609"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031407,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Dobson",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

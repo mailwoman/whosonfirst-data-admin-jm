@@ -9,6 +9,19 @@
     "geom:bbox":"-77.7629,17.88939,-77.7629,17.88939",
     "geom:latitude":17.88939,
     "geom:longitude":-77.7629,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1156",
+    "gn:asciiname":"Isaac Pond",
+    "gn:country_code":"JM",
+    "gn:dem":31,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12648385,
+    "gn:latitude":17.88939,
+    "gn:longitude":-77.7629,
+    "gn:modification_date":"2023-12-10",
+    "gn:name":"Isaac Pond",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12648385: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12648385"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031996,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Isaac Pond",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

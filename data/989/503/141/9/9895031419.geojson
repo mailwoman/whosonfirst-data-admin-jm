@@ -9,6 +9,19 @@
     "geom:bbox":"-77.42878,17.9463,-77.42878,17.9463",
     "geom:latitude":17.9463,
     "geom:longitude":-77.42878,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1273",
+    "gn:asciiname":"Perrins",
+    "gn:country_code":"JM",
+    "gn:dem":536,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572683,
+    "gn:latitude":17.9463,
+    "gn:longitude":-77.42878,
+    "gn:modification_date":"2023-12-15",
+    "gn:name":"Perrins",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572683"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031419,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Perrins",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-76.91355,18.2706,-76.91355,18.2706",
     "geom:latitude":18.2706,
     "geom:longitude":-76.91355,
+    "gn:admin1_code":"13",
+    "gn:admin2_code":"525",
+    "gn:asciiname":"Dean Pen",
+    "gn:country_code":"JM",
+    "gn:dem":326,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12639650,
+    "gn:latitude":18.2706,
+    "gn:longitude":-76.91355,
+    "gn:modification_date":"2023-11-14",
+    "gn:name":"Dean Pen",
+    "gn:timezone":"America/Juneau",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672605 (Saint Mary), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639650: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639650"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031722,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Dean Pen",
     "wof:parent_id":85672605,
     "wof:placetype":"locality",

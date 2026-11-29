@@ -9,6 +9,19 @@
     "geom:bbox":"-77.95121,18.19592,-77.95121,18.19592",
     "geom:latitude":18.19592,
     "geom:longitude":-77.95121,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1074",
+    "gn:asciiname":"Windsor Grove",
+    "gn:country_code":"JM",
+    "gn:dem":407,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640626,
+    "gn:latitude":18.19592,
+    "gn:longitude":-77.95121,
+    "gn:modification_date":"2023-12-04",
+    "gn:name":"Windsor Grove",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640626: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640626"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031903,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Windsor Grove",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

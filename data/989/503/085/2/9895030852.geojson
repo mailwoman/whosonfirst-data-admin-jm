@@ -9,6 +9,19 @@
     "geom:bbox":"-77.8852,18.2986,-77.8852,18.2986",
     "geom:latitude":18.2986,
     "geom:longitude":-77.8852,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"873",
+    "gn:asciiname":"Raby Park",
+    "gn:country_code":"JM",
+    "gn:dem":270,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535126,
+    "gn:latitude":18.2986,
+    "gn:longitude":-77.8852,
+    "gn:modification_date":"2023-06-13",
+    "gn:name":"Raby Park",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535126: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535126"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030852,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Raby Park",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

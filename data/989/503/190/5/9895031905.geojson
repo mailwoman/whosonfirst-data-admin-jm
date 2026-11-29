@@ -9,6 +9,19 @@
     "geom:bbox":"-77.966,18.2045,-77.966,18.2045",
     "geom:latitude":18.2045,
     "geom:longitude":-77.966,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1070",
+    "gn:asciiname":"Lennox Bigwoods",
+    "gn:country_code":"JM",
+    "gn:dem":374,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640629,
+    "gn:latitude":18.2045,
+    "gn:longitude":-77.966,
+    "gn:modification_date":"2023-12-05",
+    "gn:name":"Lennox Bigwoods",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640629: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640629"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031905,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Lennox Bigwoods",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

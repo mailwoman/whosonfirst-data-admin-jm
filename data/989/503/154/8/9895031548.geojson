@@ -9,6 +9,19 @@
     "geom:bbox":"-77.03656,18.06755,-77.03656,18.06755",
     "geom:latitude":18.06755,
     "geom:longitude":-77.03656,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1422",
+    "gn:asciiname":"Trafalgar",
+    "gn:country_code":"JM",
+    "gn:dem":367,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574292,
+    "gn:latitude":18.06755,
+    "gn:longitude":-77.03656,
+    "gn:modification_date":"2023-10-16",
+    "gn:name":"Trafalgar",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574292"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031548,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Trafalgar",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

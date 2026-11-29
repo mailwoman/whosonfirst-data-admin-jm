@@ -9,6 +9,19 @@
     "geom:bbox":"-77.51195,18.3455,-77.51195,18.3455",
     "geom:latitude":18.3455,
     "geom:longitude":-77.51195,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"723",
+    "gn:asciiname":"Caledonia Alps",
+    "gn:country_code":"JM",
+    "gn:dem":424,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572143,
+    "gn:latitude":18.3455,
+    "gn:longitude":-77.51195,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Caledonia Alps",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572143: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572143"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031317,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Caledonia Alps",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",
