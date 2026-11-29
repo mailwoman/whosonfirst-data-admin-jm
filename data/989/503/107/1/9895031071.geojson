@@ -9,6 +9,19 @@
     "geom:bbox":"-77.62719,18.42754,-77.62719,18.42754",
     "geom:latitude":18.42754,
     "geom:longitude":-77.62719,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"716",
+    "gn:asciiname":"Gravesend",
+    "gn:country_code":"JM",
+    "gn:dem":205,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547965,
+    "gn:latitude":18.42754,
+    "gn:longitude":-77.62719,
+    "gn:modification_date":"2023-09-01",
+    "gn:name":"Gravesend",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547965: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547965"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031071,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Gravesend",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

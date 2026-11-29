@@ -9,6 +9,19 @@
     "geom:bbox":"-76.8007,18.14154,-76.8007,18.14154",
     "geom:latitude":18.14154,
     "geom:longitude":-76.8007,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15111",
+    "gn:asciiname":"Mount Horeb",
+    "gn:country_code":"JM",
+    "gn:dem":569,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607292,
+    "gn:latitude":18.14154,
+    "gn:longitude":-76.8007,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"Mount Horeb",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607292: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607292"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031581,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mount Horeb",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

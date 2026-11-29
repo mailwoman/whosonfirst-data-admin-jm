@@ -9,6 +9,19 @@
     "geom:bbox":"-77.35069,18.17907,-77.35069,18.17907",
     "geom:latitude":18.17907,
     "geom:longitude":-77.35069,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1307",
+    "gn:asciiname":"Vaughnsfield",
+    "gn:country_code":"JM",
+    "gn:dem":591,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547083,
+    "gn:latitude":18.17907,
+    "gn:longitude":-77.35069,
+    "gn:modification_date":"2023-07-18",
+    "gn:name":"Vaughnsfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547083: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547083"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030968,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Vaughnsfield",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

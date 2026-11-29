@@ -9,6 +9,19 @@
     "geom:bbox":"-77.35586,17.89487,-77.35586,17.89487",
     "geom:latitude":17.89487,
     "geom:longitude":-77.35586,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1358",
+    "gn:asciiname":"Pass Side",
+    "gn:country_code":"JM",
+    "gn:dem":25,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688628,
+    "gn:latitude":17.89487,
+    "gn:longitude":-77.35586,
+    "gn:modification_date":"2023-12-23",
+    "gn:name":"Pass Side",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688628: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688628"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032091,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Pass Side",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

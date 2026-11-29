@@ -9,6 +9,19 @@
     "geom:bbox":"-76.5115,18.14168,-76.5115,18.14168",
     "geom:latitude":18.14168,
     "geom:longitude":-76.5115,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"433",
+    "gn:asciiname":"Dumphries",
+    "gn:country_code":"JM",
+    "gn:dem":164,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12618059,
+    "gn:latitude":18.14168,
+    "gn:longitude":-76.5115,
+    "gn:modification_date":"2023-10-21",
+    "gn:name":"Dumphries",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12618059: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12618059"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031629,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Dumphries",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

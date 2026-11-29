@@ -9,6 +9,19 @@
     "geom:bbox":"-77.38051,18.12128,-77.38051,18.12128",
     "geom:latitude":18.12128,
     "geom:longitude":-77.38051,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1323",
+    "gn:asciiname":"Martinee",
+    "gn:country_code":"JM",
+    "gn:dem":483,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688848,
+    "gn:latitude":18.12128,
+    "gn:longitude":-77.38051,
+    "gn:modification_date":"2023-12-27",
+    "gn:name":"Martinee",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688848: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688848"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032118,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Martinee",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

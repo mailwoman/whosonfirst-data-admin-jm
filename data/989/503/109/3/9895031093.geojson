@@ -9,6 +9,19 @@
     "geom:bbox":"-76.54224,17.95266,-76.54224,17.95266",
     "geom:latitude":17.95266,
     "geom:longitude":-76.54224,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"334",
+    "gn:asciiname":"Reid Mountain",
+    "gn:country_code":"JM",
+    "gn:dem":507,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12548265,
+    "gn:latitude":17.95266,
+    "gn:longitude":-76.54224,
+    "gn:modification_date":"2023-08-16",
+    "gn:name":"Reid Mountain",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12548265: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12548265"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031093,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Reid Mountain",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

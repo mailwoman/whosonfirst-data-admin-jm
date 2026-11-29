@@ -9,6 +9,19 @@
     "geom:bbox":"-77.15619,18.20299,-77.15619,18.20299",
     "geom:latitude":18.20299,
     "geom:longitude":-77.15619,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"652",
+    "gn:asciiname":"Tydixon",
+    "gn:country_code":"JM",
+    "gn:dem":911,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558078,
+    "gn:latitude":18.20299,
+    "gn:longitude":-77.15619,
+    "gn:modification_date":"2023-09-05",
+    "gn:name":"Tydixon",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558078"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031262,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Tydixon",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

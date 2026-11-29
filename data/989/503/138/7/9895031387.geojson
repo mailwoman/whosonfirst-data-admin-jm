@@ -9,6 +9,19 @@
     "geom:bbox":"-77.6095,18.12477,-77.6095,18.12477",
     "geom:latitude":18.12477,
     "geom:longitude":-77.6095,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1220",
+    "gn:asciiname":"Mayfield",
+    "gn:country_code":"JM",
+    "gn:dem":738,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572541,
+    "gn:latitude":18.12477,
+    "gn:longitude":-77.6095,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Mayfield",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572541"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031387,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mayfield",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

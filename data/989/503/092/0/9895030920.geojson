@@ -9,6 +9,19 @@
     "geom:bbox":"-77.37811,18.10849,-77.37811,18.10849",
     "geom:latitude":18.10849,
     "geom:longitude":-77.37811,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1323",
+    "gn:asciiname":"Lady Hume",
+    "gn:country_code":"JM",
+    "gn:dem":380,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541905,
+    "gn:latitude":18.10849,
+    "gn:longitude":-77.37811,
+    "gn:modification_date":"2023-07-12",
+    "gn:name":"Lady Hume",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541905: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541905"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030920,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Lady Hume",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.29472,18.01808,-77.29472,18.01808",
     "geom:latitude":18.01808,
     "geom:longitude":-77.29472,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1342",
+    "gn:asciiname":"Breadnut Valley",
+    "gn:country_code":"JM",
+    "gn:dem":206,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688860,
+    "gn:latitude":18.01808,
+    "gn:longitude":-77.29472,
+    "gn:modification_date":"2023-12-28",
+    "gn:name":"Breadnut Valley",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688860"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032128,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Breadnut Valley",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.83598,18.4799,-77.83598,18.4799",
     "geom:latitude":18.4799,
     "geom:longitude":-77.83598,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"812",
+    "gn:asciiname":"Running Gut",
+    "gn:country_code":"JM",
+    "gn:dem":321,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535287,
+    "gn:latitude":18.4799,
+    "gn:longitude":-77.83598,
+    "gn:modification_date":"2023-12-08",
+    "gn:name":"Running Gut",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535287: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535287"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030862,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Running Gut",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

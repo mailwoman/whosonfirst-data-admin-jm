@@ -9,6 +9,19 @@
     "geom:bbox":"-77.91687,18.31572,-77.91687,18.31572",
     "geom:latitude":18.31572,
     "geom:longitude":-77.91687,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"913",
+    "gn:asciiname":"Senior",
+    "gn:country_code":"JM",
+    "gn:dem":169,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12535124,
+    "gn:latitude":18.31572,
+    "gn:longitude":-77.91687,
+    "gn:modification_date":"2023-12-01",
+    "gn:name":"Senior",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672563 (Hanover), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12535124: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12535124"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030851,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Senior",
     "wof:parent_id":85672563,
     "wof:placetype":"locality",

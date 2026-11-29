@@ -9,6 +9,19 @@
     "geom:bbox":"-76.45398,17.9418,-76.45398,17.9418",
     "geom:latitude":17.9418,
     "geom:longitude":-76.45398,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"330",
+    "gn:asciiname":"Patto Gully",
+    "gn:country_code":"JM",
+    "gn:dem":243,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687048,
+    "gn:latitude":17.9418,
+    "gn:longitude":-76.45398,
+    "gn:modification_date":"2023-12-17",
+    "gn:name":"Patto Gully",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687048: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687048"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032062,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Patto Gully",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

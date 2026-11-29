@@ -9,6 +9,19 @@
     "geom:bbox":"-77.99739,18.24523,-77.99739,18.24523",
     "geom:latitude":18.24523,
     "geom:longitude":-77.99739,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1029",
+    "gn:asciiname":"Gibraltar",
+    "gn:country_code":"JM",
+    "gn:dem":436,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640564,
+    "gn:latitude":18.24523,
+    "gn:longitude":-77.99739,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"Gibraltar",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640564: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640564"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031882,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Gibraltar",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

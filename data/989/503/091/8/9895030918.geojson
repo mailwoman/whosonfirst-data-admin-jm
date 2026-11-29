@@ -9,6 +9,19 @@
     "geom:bbox":"-77.3681,17.9743,-77.3681,17.9743",
     "geom:latitude":17.9743,
     "geom:longitude":-77.3681,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1357",
+    "gn:asciiname":"Bailey's Pen",
+    "gn:country_code":"JM",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541893,
+    "gn:latitude":17.9743,
+    "gn:longitude":-77.3681,
+    "gn:modification_date":"2023-07-12",
+    "gn:name":"Bailey's Pen",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541893: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541893"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030918,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Bailey's Pen",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

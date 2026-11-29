@@ -9,6 +9,19 @@
     "geom:bbox":"-77.75512,17.88331,-77.75512,17.88331",
     "geom:latitude":17.88331,
     "geom:longitude":-77.75512,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1156",
+    "gn:asciiname":"Frenchman",
+    "gn:country_code":"JM",
+    "gn:dem":20,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572311,
+    "gn:latitude":17.88331,
+    "gn:longitude":-77.75512,
+    "gn:modification_date":"2023-12-12",
+    "gn:name":"Frenchman",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572311: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572311"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031332,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Frenchman",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

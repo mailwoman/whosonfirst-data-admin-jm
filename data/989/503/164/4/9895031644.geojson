@@ -9,6 +9,20 @@
     "geom:bbox":"-76.8511,18.14,-76.8511,18.14",
     "geom:latitude":18.14,
     "geom:longitude":-76.8511,
+    "gn:admin1_code":"08",
+    "gn:admin2_code":"15110",
+    "gn:asciiname":"Fern Hill",
+    "gn:country_code":"JM",
+    "gn:dem":356,
+    "gn:elevation":360,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12624860,
+    "gn:latitude":18.14,
+    "gn:longitude":-76.8511,
+    "gn:modification_date":"2023-10-22",
+    "gn:name":"Fern Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +43,11 @@
         {
             "citation":"The hierarchy of WOF region 85672609 (Saint Andrew), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12624860: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12624860"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +72,7 @@
         }
     ],
     "wof:id":9895031644,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Fern Hill",
     "wof:parent_id":85672609,
     "wof:placetype":"locality",

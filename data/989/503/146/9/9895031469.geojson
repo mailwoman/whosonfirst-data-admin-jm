@@ -9,6 +9,19 @@
     "geom:bbox":"-76.90185,17.89086,-76.90185,17.89086",
     "geom:latitude":17.89086,
     "geom:longitude":-76.90185,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1451",
+    "gn:asciiname":"Saint George's Cliff",
+    "gn:country_code":"JM",
+    "gn:dem":3,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573962,
+    "gn:latitude":17.89086,
+    "gn:longitude":-76.90185,
+    "gn:modification_date":"2023-10-07",
+    "gn:name":"Saint George's Cliff",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573962: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573962"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031469,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Saint George's Cliff",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

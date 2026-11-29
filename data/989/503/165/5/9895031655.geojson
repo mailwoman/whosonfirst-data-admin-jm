@@ -9,6 +9,19 @@
     "geom:bbox":"-77.30558,17.97247,-77.30558,17.97247",
     "geom:latitude":17.97247,
     "geom:longitude":-77.30558,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1355",
+    "gn:asciiname":"Georges Pen",
+    "gn:country_code":"JM",
+    "gn:dem":56,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12625349,
+    "gn:latitude":17.97247,
+    "gn:longitude":-77.30558,
+    "gn:modification_date":"2023-10-27",
+    "gn:name":"Georges Pen",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12625349: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12625349"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031655,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Georges Pen",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

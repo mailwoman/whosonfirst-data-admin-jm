@@ -9,6 +9,19 @@
     "geom:bbox":"-77.54385,17.99133,-77.54385,17.99133",
     "geom:latitude":17.99133,
     "geom:longitude":-77.54385,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1262",
+    "gn:asciiname":"Swabys Hope",
+    "gn:country_code":"JM",
+    "gn:dem":795,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687171,
+    "gn:latitude":17.99133,
+    "gn:longitude":-77.54385,
+    "gn:modification_date":"2023-12-19",
+    "gn:name":"Swabys Hope",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687171: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687171"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032070,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Swabys Hope",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

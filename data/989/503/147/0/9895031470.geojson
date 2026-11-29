@@ -9,6 +9,19 @@
     "geom:bbox":"-76.90951,17.88644,-76.90951,17.88644",
     "geom:latitude":17.88644,
     "geom:longitude":-76.90951,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1451",
+    "gn:asciiname":"Sandhills Vista",
+    "gn:country_code":"JM",
+    "gn:dem":24,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573963,
+    "gn:latitude":17.88644,
+    "gn:longitude":-76.90951,
+    "gn:modification_date":"2023-10-07",
+    "gn:name":"Sandhills Vista",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573963: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573963"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031470,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Sandhills Vista",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

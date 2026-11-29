@@ -9,6 +9,19 @@
     "geom:bbox":"-77.59525,18.25722,-77.59525,18.25722",
     "geom:latitude":18.25722,
     "geom:longitude":-77.59525,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"728",
+    "gn:asciiname":"Dry Hill",
+    "gn:country_code":"JM",
+    "gn:dem":535,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572093,
+    "gn:latitude":18.25722,
+    "gn:longitude":-77.59525,
+    "gn:modification_date":"2023-09-09",
+    "gn:name":"Dry Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572093: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572093"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031305,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Dry Hill",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.87743,18.13923,-77.87743,18.13923",
     "geom:latitude":18.13923,
     "geom:longitude":-77.87743,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1118",
+    "gn:asciiname":"Cheltenham",
+    "gn:country_code":"JM",
+    "gn:dem":297,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12558112,
+    "gn:latitude":18.13923,
+    "gn:longitude":-77.87743,
+    "gn:modification_date":"2023-12-10",
+    "gn:name":"Cheltenham",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12558112: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12558112"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031268,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Cheltenham",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

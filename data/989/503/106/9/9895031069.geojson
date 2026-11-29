@@ -9,6 +9,19 @@
     "geom:bbox":"-77.89462,18.27392,-77.89462,18.27392",
     "geom:latitude":18.27392,
     "geom:longitude":-77.89462,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1020",
+    "gn:asciiname":"Scarlett Field",
+    "gn:country_code":"JM",
+    "gn:dem":207,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547928,
+    "gn:latitude":18.27392,
+    "gn:longitude":-77.89462,
+    "gn:modification_date":"2023-12-05",
+    "gn:name":"Scarlett Field",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547928: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547928"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031069,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Scarlett Field",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

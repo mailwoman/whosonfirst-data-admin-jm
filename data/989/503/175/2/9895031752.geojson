@@ -9,6 +9,19 @@
     "geom:bbox":"-76.89896,18.11687,-76.89896,18.11687",
     "geom:latitude":18.11687,
     "geom:longitude":-76.89896,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Carew Castle",
+    "gn:country_code":"JM",
+    "gn:dem":226,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12639863,
+    "gn:latitude":18.11687,
+    "gn:longitude":-76.89896,
+    "gn:modification_date":"2025-04-20",
+    "gn:name":"Carew Castle",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639863: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639863"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031752,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Carew Castle",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

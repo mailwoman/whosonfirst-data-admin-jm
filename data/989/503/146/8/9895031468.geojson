@@ -9,6 +9,19 @@
     "geom:bbox":"-76.99485,17.99598,-76.99485,17.99598",
     "geom:latitude":17.99598,
     "geom:longitude":-76.99485,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1431",
+    "gn:asciiname":"Innswood Village",
+    "gn:country_code":"JM",
+    "gn:dem":29,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573955,
+    "gn:latitude":17.99598,
+    "gn:longitude":-76.99485,
+    "gn:modification_date":"2023-10-07",
+    "gn:name":"Innswood Village",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573955: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573955"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031468,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Innswood Village",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

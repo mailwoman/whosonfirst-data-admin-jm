@@ -9,6 +9,19 @@
     "geom:bbox":"-77.9218,18.3348,-77.9218,18.3348",
     "geom:latitude":18.3348,
     "geom:longitude":-77.9218,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"870",
+    "gn:asciiname":"Hazelymph",
+    "gn:country_code":"JM",
+    "gn:dem":150,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541707,
+    "gn:latitude":18.3348,
+    "gn:longitude":-77.9218,
+    "gn:modification_date":"2023-07-05",
+    "gn:name":"Hazelymph",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541707: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541707"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030890,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Hazelymph",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

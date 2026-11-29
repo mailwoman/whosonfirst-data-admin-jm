@@ -9,6 +9,19 @@
     "geom:bbox":"-77.53502,18.29032,-77.53502,18.29032",
     "geom:latitude":18.29032,
     "geom:longitude":-77.53502,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"731",
+    "gn:asciiname":"Freemans Hall",
+    "gn:country_code":"JM",
+    "gn:dem":472,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572096,
+    "gn:latitude":18.29032,
+    "gn:longitude":-77.53502,
+    "gn:modification_date":"2023-09-09",
+    "gn:name":"Freemans Hall",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572096: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572096"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031306,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Freemans Hall",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

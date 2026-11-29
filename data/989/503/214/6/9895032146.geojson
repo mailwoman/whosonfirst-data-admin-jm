@@ -9,6 +9,19 @@
     "geom:bbox":"-77.1871,18.05824,-77.1871,18.05824",
     "geom:latitude":18.05824,
     "geom:longitude":-77.1871,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1329",
+    "gn:asciiname":"Provost",
+    "gn:country_code":"JM",
+    "gn:dem":545,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688910,
+    "gn:latitude":18.05824,
+    "gn:longitude":-77.1871,
+    "gn:modification_date":"2023-12-29",
+    "gn:name":"Provost",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688910: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688910"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032146,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Provost",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

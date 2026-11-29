@@ -9,6 +9,19 @@
     "geom:bbox":"-76.58918,17.97443,-76.58918,17.97443",
     "geom:latitude":17.97443,
     "geom:longitude":-76.58918,
+    "gn:admin1_code":"14",
+    "gn:admin2_code":"336",
+    "gn:asciiname":"Manheim",
+    "gn:country_code":"JM",
+    "gn:dem":801,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12557037,
+    "gn:latitude":17.97443,
+    "gn:longitude":-76.58918,
+    "gn:modification_date":"2023-08-17",
+    "gn:name":"Manheim",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672615 (Saint Thomas), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12557037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12557037"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031097,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Manheim",
     "wof:parent_id":85672615,
     "wof:placetype":"locality",

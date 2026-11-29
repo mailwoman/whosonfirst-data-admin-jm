@@ -9,6 +9,19 @@
     "geom:bbox":"-77.80311,17.96947,-77.80311,17.96947",
     "geom:latitude":17.96947,
     "geom:longitude":-77.80311,
+    "gn:admin1_code":"11",
+    "gn:admin2_code":"1139",
+    "gn:asciiname":"Stilton",
+    "gn:country_code":"JM",
+    "gn:dem":63,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLF",
+    "gn:geonameid":12572445,
+    "gn:latitude":17.96947,
+    "gn:longitude":-77.80311,
+    "gn:modification_date":"2023-09-18",
+    "gn:name":"Stilton",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572445: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572445"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031367,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Stilton",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

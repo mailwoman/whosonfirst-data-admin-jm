@@ -9,6 +9,19 @@
     "geom:bbox":"-77.45212,18.32377,-77.45212,18.32377",
     "geom:latitude":18.32377,
     "geom:longitude":-77.45212,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"641",
+    "gn:asciiname":"Barnstaple",
+    "gn:country_code":"JM",
+    "gn:dem":607,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640086,
+    "gn:latitude":18.32377,
+    "gn:longitude":-77.45212,
+    "gn:modification_date":"2023-11-25",
+    "gn:name":"Barnstaple",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640086: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640086"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031799,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Barnstaple",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

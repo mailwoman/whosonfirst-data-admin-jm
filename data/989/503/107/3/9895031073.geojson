@@ -9,6 +9,19 @@
     "geom:bbox":"-77.79,18.4346,-77.79,18.4346",
     "geom:latitude":18.4346,
     "geom:longitude":-77.79,
+    "gn:admin1_code":"12",
+    "gn:admin2_code":"824",
+    "gn:asciiname":"Adelphi Land",
+    "gn:country_code":"JM",
+    "gn:dem":197,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547968,
+    "gn:latitude":18.4346,
+    "gn:longitude":-77.79,
+    "gn:modification_date":"2023-08-14",
+    "gn:name":"Adelphi Land",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672573 (Saint James), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547968: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547968"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031073,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Adelphi Land",
     "wof:parent_id":85672573,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.63007,18.2373,-77.63007,18.2373",
     "geom:latitude":18.2373,
     "geom:longitude":-77.63007,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1201",
+    "gn:asciiname":"Chamberlin",
+    "gn:country_code":"JM",
+    "gn:dem":514,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572565,
+    "gn:latitude":18.2373,
+    "gn:longitude":-77.63007,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Chamberlin",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572565: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572565"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031390,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Chamberlin",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

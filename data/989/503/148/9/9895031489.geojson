@@ -9,6 +9,19 @@
     "geom:bbox":"-77.225,18.03,-77.225,18.03",
     "geom:latitude":18.03,
     "geom:longitude":-77.225,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1346",
+    "gn:asciiname":"Canoe Valley",
+    "gn:country_code":"JM",
+    "gn:dem":111,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574074,
+    "gn:latitude":18.03,
+    "gn:longitude":-77.225,
+    "gn:modification_date":"2023-12-24",
+    "gn:name":"Canoe Valley",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574074: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574074"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031489,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Canoe Valley",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

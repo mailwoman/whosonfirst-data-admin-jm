@@ -9,6 +9,19 @@
     "geom:bbox":"-77.4913,18.3707,-77.4913,18.3707",
     "geom:latitude":18.3707,
     "geom:longitude":-77.4913,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"723",
+    "gn:asciiname":"Vale Royal Mountain",
+    "gn:country_code":"JM",
+    "gn:dem":366,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572135,
+    "gn:latitude":18.3707,
+    "gn:longitude":-77.4913,
+    "gn:modification_date":"2023-09-11",
+    "gn:name":"Vale Royal Mountain",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572135: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572135"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031312,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Vale Royal Mountain",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-78.22772,18.23322,-78.22772,18.23322",
     "geom:latitude":18.23322,
     "geom:longitude":-78.22772,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1046",
+    "gn:asciiname":"Drummond Lodge",
+    "gn:country_code":"JM",
+    "gn:dem":14,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640579,
+    "gn:latitude":18.23322,
+    "gn:longitude":-78.22772,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"Drummond Lodge",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640579: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640579"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031888,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Drummond Lodge",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

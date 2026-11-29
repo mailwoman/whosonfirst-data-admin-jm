@@ -9,6 +9,19 @@
     "geom:bbox":"-77.97885,18.1764,-77.97885,18.1764",
     "geom:latitude":18.1764,
     "geom:longitude":-77.97885,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1076",
+    "gn:asciiname":"Ivanhoe",
+    "gn:country_code":"JM",
+    "gn:dem":575,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640558,
+    "gn:latitude":18.1764,
+    "gn:longitude":-77.97885,
+    "gn:modification_date":"2023-12-02",
+    "gn:name":"Ivanhoe",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640558: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640558"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031880,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Ivanhoe",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

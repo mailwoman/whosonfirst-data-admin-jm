@@ -9,6 +9,19 @@
     "geom:bbox":"-77.45361,18.10591,-77.45361,18.10591",
     "geom:latitude":18.10591,
     "geom:longitude":-77.45361,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1226",
+    "gn:asciiname":"Mango Grove",
+    "gn:country_code":"JM",
+    "gn:dem":724,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572656,
+    "gn:latitude":18.10591,
+    "gn:longitude":-77.45361,
+    "gn:modification_date":"2023-09-25",
+    "gn:name":"Mango Grove",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572656: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572656"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031414,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Mango Grove",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

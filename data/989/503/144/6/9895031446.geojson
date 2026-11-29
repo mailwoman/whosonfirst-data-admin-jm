@@ -9,6 +9,19 @@
     "geom:bbox":"-77.51021,17.94168,-77.51021,17.94168",
     "geom:latitude":17.94168,
     "geom:longitude":-77.51021,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1266",
+    "gn:asciiname":"Hartham Rudds Corner",
+    "gn:country_code":"JM",
+    "gn:dem":777,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573752,
+    "gn:latitude":17.94168,
+    "gn:longitude":-77.51021,
+    "gn:modification_date":"2023-09-30",
+    "gn:name":"Hartham Rudds Corner",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573752: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573752"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031446,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Hartham Rudds Corner",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

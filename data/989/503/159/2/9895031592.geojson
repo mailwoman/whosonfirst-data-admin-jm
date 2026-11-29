@@ -9,6 +9,19 @@
     "geom:bbox":"-76.58493,18.12817,-76.58493,18.12817",
     "geom:latitude":18.12817,
     "geom:longitude":-76.58493,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"434",
+    "gn:asciiname":"Georges Field",
+    "gn:country_code":"JM",
+    "gn:dem":269,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607306,
+    "gn:latitude":18.12817,
+    "gn:longitude":-76.58493,
+    "gn:modification_date":"2023-12-30",
+    "gn:name":"Georges Field",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607306: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607306"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031592,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Georges Field",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-78.08617,18.37,-78.08617,18.37",
     "geom:latitude":18.37,
     "geom:longitude":-78.08617,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"919",
+    "gn:asciiname":"Hills Brook",
+    "gn:country_code":"JM",
+    "gn:dem":293,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12541813,
+    "gn:latitude":18.37,
+    "gn:longitude":-78.08617,
+    "gn:modification_date":"2023-07-08",
+    "gn:name":"Hills Brook",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672563 (Hanover), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12541813: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12541813"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030908,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Hills Brook",
     "wof:parent_id":85672563,
     "wof:placetype":"locality",

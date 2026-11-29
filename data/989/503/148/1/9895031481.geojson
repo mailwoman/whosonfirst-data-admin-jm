@@ -9,6 +9,19 @@
     "geom:bbox":"-76.92421,18.10746,-76.92421,18.10746",
     "geom:latitude":18.10746,
     "geom:longitude":-76.92421,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1412",
+    "gn:asciiname":"Vauxhall",
+    "gn:country_code":"JM",
+    "gn:dem":620,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12574018,
+    "gn:latitude":18.10746,
+    "gn:longitude":-76.92421,
+    "gn:modification_date":"2023-10-10",
+    "gn:name":"Vauxhall",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12574018: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12574018"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031481,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Vauxhall",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

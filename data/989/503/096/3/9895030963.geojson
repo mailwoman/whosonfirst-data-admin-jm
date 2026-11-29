@@ -9,6 +9,19 @@
     "geom:bbox":"-77.3601,18.1648,-77.3601,18.1648",
     "geom:latitude":18.1648,
     "geom:longitude":-77.3601,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1316",
+    "gn:asciiname":"Desire",
+    "gn:country_code":"JM",
+    "gn:dem":475,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547078,
+    "gn:latitude":18.1648,
+    "gn:longitude":-77.3601,
+    "gn:modification_date":"2023-07-18",
+    "gn:name":"Desire",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547078: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547078"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030963,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Desire",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

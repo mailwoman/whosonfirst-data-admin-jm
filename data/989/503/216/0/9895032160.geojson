@@ -9,6 +9,19 @@
     "geom:bbox":"-77.26573,18.09989,-77.26573,18.09989",
     "geom:latitude":18.09989,
     "geom:longitude":-77.26573,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1327",
+    "gn:asciiname":"Danks Savoy",
+    "gn:country_code":"JM",
+    "gn:dem":213,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12688952,
+    "gn:latitude":18.09989,
+    "gn:longitude":-77.26573,
+    "gn:modification_date":"2023-12-30",
+    "gn:name":"Danks Savoy",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12688952: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12688952"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032160,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Danks Savoy",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

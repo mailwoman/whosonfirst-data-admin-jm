@@ -9,6 +9,19 @@
     "geom:bbox":"-78.0195,18.14677,-78.0195,18.14677",
     "geom:latitude":18.14677,
     "geom:longitude":-78.0195,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1079",
+    "gn:asciiname":"Cherry Hill",
+    "gn:country_code":"JM",
+    "gn:dem":110,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640541,
+    "gn:latitude":18.14677,
+    "gn:longitude":-78.0195,
+    "gn:modification_date":"2023-12-01",
+    "gn:name":"Cherry Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640541: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640541"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031874,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Cherry Hill",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

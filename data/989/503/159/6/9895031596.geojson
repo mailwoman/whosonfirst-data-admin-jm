@@ -9,6 +9,19 @@
     "geom:bbox":"-76.62349,18.17724,-76.62349,18.17724",
     "geom:latitude":18.17724,
     "geom:longitude":-76.62349,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"405",
+    "gn:asciiname":"Catalina",
+    "gn:country_code":"JM",
+    "gn:dem":245,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607339,
+    "gn:latitude":18.17724,
+    "gn:longitude":-76.62349,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"Catalina",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607339"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031596,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Catalina",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

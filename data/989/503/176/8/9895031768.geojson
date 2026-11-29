@@ -9,6 +9,19 @@
     "geom:bbox":"-77.12291,18.378,-77.12291,18.378",
     "geom:latitude":18.378,
     "geom:longitude":-77.12291,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"617",
+    "gn:asciiname":"Murphy Hill",
+    "gn:country_code":"JM",
+    "gn:dem":385,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12639900,
+    "gn:latitude":18.378,
+    "gn:longitude":-77.12291,
+    "gn:modification_date":"2023-11-20",
+    "gn:name":"Murphy Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12639900: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12639900"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031768,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Murphy Hill",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

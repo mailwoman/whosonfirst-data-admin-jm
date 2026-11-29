@@ -9,6 +9,19 @@
     "geom:bbox":"-77.5185,18.34696,-77.5185,18.34696",
     "geom:latitude":18.34696,
     "geom:longitude":-77.5185,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"723",
+    "gn:asciiname":"Linton",
+    "gn:country_code":"JM",
+    "gn:dem":415,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572142,
+    "gn:latitude":18.34696,
+    "gn:longitude":-77.5185,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Linton",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572142: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572142"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031316,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Linton",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

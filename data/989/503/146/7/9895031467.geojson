@@ -9,6 +9,19 @@
     "geom:bbox":"-76.94658,18.0431,-76.94658,18.0431",
     "geom:latitude":18.0431,
     "geom:longitude":-76.94658,
+    "gn:admin1_code":"10",
+    "gn:admin2_code":"1418",
+    "gn:asciiname":"De La Vega Heights",
+    "gn:country_code":"JM",
+    "gn:dem":225,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573948,
+    "gn:latitude":18.0431,
+    "gn:longitude":-76.94658,
+    "gn:modification_date":"2023-10-17",
+    "gn:name":"De La Vega Heights",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672601 (Saint Catherine), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573948: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573948"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031467,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"De La Vega Heights",
     "wof:parent_id":85672601,
     "wof:placetype":"locality",

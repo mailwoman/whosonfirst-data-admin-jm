@@ -9,6 +9,19 @@
     "geom:bbox":"-77.9795,18.107,-77.9795,18.107",
     "geom:latitude":18.107,
     "geom:longitude":-77.9795,
+    "gn:admin1_code":"16",
+    "gn:admin2_code":"1084",
+    "gn:asciiname":"Little Culloden",
+    "gn:country_code":"JM",
+    "gn:dem":140,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640618,
+    "gn:latitude":18.107,
+    "gn:longitude":-77.9795,
+    "gn:modification_date":"2023-12-04",
+    "gn:name":"Little Culloden",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672583 (Westmoreland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640618: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640618"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031900,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Little Culloden",
     "wof:parent_id":85672583,
     "wof:placetype":"locality",

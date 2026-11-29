@@ -9,6 +9,19 @@
     "geom:bbox":"-76.49743,18.19921,-76.49743,18.19921",
     "geom:latitude":18.19921,
     "geom:longitude":-76.49743,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"411",
+    "gn:asciiname":"Snow Hill",
+    "gn:country_code":"JM",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547344,
+    "gn:latitude":18.19921,
+    "gn:longitude":-76.49743,
+    "gn:modification_date":"2023-07-28",
+    "gn:name":"Snow Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547344: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547344"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031010,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Snow Hill",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

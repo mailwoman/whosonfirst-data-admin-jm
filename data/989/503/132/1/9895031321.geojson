@@ -9,6 +9,19 @@
     "geom:bbox":"-77.46154,18.4376,-77.46154,18.4376",
     "geom:latitude":18.4376,
     "geom:longitude":-77.46154,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"705",
+    "gn:asciiname":"Green Hill",
+    "gn:country_code":"JM",
+    "gn:dem":190,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572168,
+    "gn:latitude":18.4376,
+    "gn:longitude":-77.46154,
+    "gn:modification_date":"2023-11-30",
+    "gn:name":"Green Hill",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672579 (Trelawny), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572168: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572168"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031321,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Green Hill",
     "wof:parent_id":85672579,
     "wof:placetype":"locality",

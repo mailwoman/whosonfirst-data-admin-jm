@@ -9,6 +9,19 @@
     "geom:bbox":"-77.53437,17.89954,-77.53437,17.89954",
     "geom:latitude":17.89954,
     "geom:longitude":-77.53437,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1267",
+    "gn:asciiname":"Lottery",
+    "gn:country_code":"JM",
+    "gn:dem":645,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12687635,
+    "gn:latitude":17.89954,
+    "gn:longitude":-77.53437,
+    "gn:modification_date":"2023-12-21",
+    "gn:name":"Lottery",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12687635: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12687635"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032082,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Lottery",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

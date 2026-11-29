@@ -9,6 +9,19 @@
     "geom:bbox":"-77.35929,18.3025,-77.35929,18.3025",
     "geom:latitude":18.3025,
     "geom:longitude":-77.35929,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"627",
+    "gn:asciiname":"Bristol",
+    "gn:country_code":"JM",
+    "gn:dem":612,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":13526683,
+    "gn:latitude":18.3025,
+    "gn:longitude":-77.35929,
+    "gn:modification_date":"2025-09-19",
+    "gn:name":"Bristol",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13526683: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13526683"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895032177,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Bristol",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",

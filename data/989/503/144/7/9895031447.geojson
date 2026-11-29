@@ -9,6 +9,19 @@
     "geom:bbox":"-77.51074,17.92957,-77.51074,17.92957",
     "geom:latitude":17.92957,
     "geom:longitude":-77.51074,
+    "gn:admin1_code":"04",
+    "gn:admin2_code":"1266",
+    "gn:asciiname":"Stone's Hope",
+    "gn:country_code":"JM",
+    "gn:dem":749,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12573753,
+    "gn:latitude":17.92957,
+    "gn:longitude":-77.51074,
+    "gn:modification_date":"2023-09-30",
+    "gn:name":"Stone's Hope",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672567 (Manchester), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12573753: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12573753"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031447,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Stone's Hope",
     "wof:parent_id":85672567,
     "wof:placetype":"locality",

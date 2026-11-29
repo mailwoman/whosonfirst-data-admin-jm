@@ -9,6 +9,19 @@
     "geom:bbox":"-77.99311,18.44158,-77.99311,18.44158",
     "geom:latitude":18.44158,
     "geom:longitude":-77.99311,
+    "gn:admin1_code":"02",
+    "gn:admin2_code":"909",
+    "gn:asciiname":"Woodlands",
+    "gn:country_code":"JM",
+    "gn:dem":107,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547896,
+    "gn:latitude":18.44158,
+    "gn:longitude":-77.99311,
+    "gn:modification_date":"2023-08-11",
+    "gn:name":"Woodlands",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672563 (Hanover), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547896: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547896"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031062,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Woodlands",
     "wof:parent_id":85672563,
     "wof:placetype":"locality",

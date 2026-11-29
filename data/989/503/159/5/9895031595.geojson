@@ -9,6 +9,19 @@
     "geom:bbox":"-76.59882,18.17511,-76.59882,18.17511",
     "geom:latitude":18.17511,
     "geom:longitude":-76.59882,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"407",
+    "gn:asciiname":"New Eden",
+    "gn:country_code":"JM",
+    "gn:dem":135,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12607310,
+    "gn:latitude":18.17511,
+    "gn:longitude":-76.59882,
+    "gn:modification_date":"2023-10-19",
+    "gn:name":"New Eden",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12607310: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12607310"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031595,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"New Eden",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

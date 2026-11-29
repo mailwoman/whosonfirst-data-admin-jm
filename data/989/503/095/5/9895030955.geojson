@@ -9,6 +9,19 @@
     "geom:bbox":"-77.33396,18.09129,-77.33396,18.09129",
     "geom:latitude":18.09129,
     "geom:longitude":-77.33396,
+    "gn:admin1_code":"01",
+    "gn:admin2_code":"1333",
+    "gn:asciiname":"Blackwoods",
+    "gn:country_code":"JM",
+    "gn:dem":571,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12547037,
+    "gn:latitude":18.09129,
+    "gn:longitude":-77.33396,
+    "gn:modification_date":"2023-12-27",
+    "gn:name":"Blackwoods",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672559 (Clarendon), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12547037: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12547037"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895030955,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Blackwoods",
     "wof:parent_id":85672559,
     "wof:placetype":"locality",

@@ -9,6 +9,19 @@
     "geom:bbox":"-77.6325,18.23775,-77.6325,18.23775",
     "geom:latitude":18.23775,
     "geom:longitude":-77.6325,
+    "gn:admin1_code":"15",
+    "gn:admin2_code":"727",
+    "gn:asciiname":"Chamberlin part of",
+    "gn:country_code":"JM",
+    "gn:dem":514,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12572566,
+    "gn:latitude":18.23775,
+    "gn:longitude":-77.6325,
+    "gn:modification_date":"2023-09-22",
+    "gn:name":"Chamberlin part of",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672569 (Saint Elizabeth), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12572566: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12572566"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031391,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Chamberlin part of",
     "wof:parent_id":85672569,
     "wof:placetype":"locality",

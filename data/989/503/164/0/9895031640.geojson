@@ -9,6 +9,19 @@
     "geom:bbox":"-76.6795,18.14925,-76.6795,18.14925",
     "geom:latitude":18.14925,
     "geom:longitude":-76.6795,
+    "gn:admin1_code":"07",
+    "gn:admin2_code":"441",
+    "gn:asciiname":"Brooks",
+    "gn:country_code":"JM",
+    "gn:dem":488,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12620673,
+    "gn:latitude":18.14925,
+    "gn:longitude":-76.6795,
+    "gn:modification_date":"2023-10-21",
+    "gn:name":"Brooks",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672591 (Portland), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12620673: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12620673"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031640,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Brooks",
     "wof:parent_id":85672591,
     "wof:placetype":"locality",

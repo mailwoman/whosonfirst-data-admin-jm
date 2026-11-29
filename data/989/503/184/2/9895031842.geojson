@@ -9,6 +9,19 @@
     "geom:bbox":"-77.23134,18.37128,-77.23134,18.37128",
     "geom:latitude":18.37128,
     "geom:longitude":-77.23134,
+    "gn:admin1_code":"09",
+    "gn:admin2_code":"619",
+    "gn:asciiname":"Road Vale",
+    "gn:country_code":"JM",
+    "gn:dem":601,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPL",
+    "gn:geonameid":12640339,
+    "gn:latitude":18.37128,
+    "gn:longitude":-77.23134,
+    "gn:modification_date":"2023-11-29",
+    "gn:name":"Road Vale",
+    "gn:timezone":"America/Jamaica",
     "iso:country":"JM",
     "mailwoman:sources":[
         {
@@ -29,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85672599 (Saint Ann), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 12640339: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/12640339"
         }
     ],
     "mz:is_current":1,
@@ -53,7 +71,7 @@
         }
     ],
     "wof:id":9895031842,
-    "wof:lastmodified":1795735002,
+    "wof:lastmodified":1795932726,
     "wof:name":"Road Vale",
     "wof:parent_id":85672599,
     "wof:placetype":"locality",
